@@ -1,0 +1,13 @@
+.DS_Store
+.env
+.git
+.gitignore
+.pytest_cache
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+venv
+.venv
+face_db
+*.log
