@@ -1,0 +1,25 @@
+# FastAPI + Server
+
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+python-multipart==0.0.9
+
+# Face Recognition
+
+deepface==0.0.93
+numpy==1.26.4
+Pillow==10.4.0
+opencv-python-headless==4.10.0.84
+
+# Mistral AI
+
+mistralai==1.0.3
+
+# Text-to-Speech
+
+gTTS==2.5.3
+
+# Utilities
+
+python-dotenv==1.0.1
+pydantic==2.8.2
